@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Feedback and Bayes risk under independent standard normal priors. The five design columns give $S=M^2(R-Q/M)$; parentheses give one simulation standard error in the last digits. $\Delta=S_{\mathrm{D3}}-S_{\mathrm{P4}}$ is paired; the gain is $100(R_{\mathrm{D3}}-R_{\mathrm{P4}})/R_{\mathrm{D3}}$, in percent.}
+\label{tab:finite-rounds}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+$M$ & Two & P3 & D3 & P4 & Sequential & $\Delta$ & Gain (\%) \\
+\midrule
+$10^2$ & 8.434 & $2.52651(13)$ & $2.13483(10)$ & $1.10958(25)$ & $-1.00621(73)$ & $1.02526(25)$ & 0.311 \\
+$10^3$ & 29.857 & $4.37423(67)$ & $3.95127(62)$ & $1.44509(75)$ & $-1.17319(75)$ & $2.50618(76)$ & 0.0765 \\
+$10^4$ & 83.952 & $5.22008(98)$ & $4.74596(98)$ & $1.1314(13)$ & $-1.23548(62)$ & $3.6146(15)$ & 0.011 \\
+$10^5$ & 216.665 & $5.3390(38)$ & $4.8622(38)$ & $0.6423(26)$ & $-1.25934(55)$ & $4.2199(42)$ & 0.00129 \\
+$10^6$ & 535.689 & $5.0380(72)$ & $4.6694(64)$ & $0.1810(37)$ & $-1.26820(42)$ & $4.4884(78)$ & 0.000137 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{.98\linewidth}\footnotesize
+Two uses numerical integration and integer optimization. P3 and P4 use tuned safety margins and clipped plug-in allocations. D3 interpolates a numerically optimized second decision and takes the conditionally optimal integer last batch. The sequential rule adjusts the one-step priority for uncertainty. These are risks of specified procedures, not computed optima over all adaptive designs. Simulation errors use 48 independent randomizations after tuning.
+\end{minipage}
+\end{table}

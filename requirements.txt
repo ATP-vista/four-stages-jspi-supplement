@@ -1,0 +1,4 @@
+# Python 3.13 (runs archived with 3.13.5 on macOS arm64)
+numpy==2.5.3
+scipy==1.18.1
+numba==0.68.0

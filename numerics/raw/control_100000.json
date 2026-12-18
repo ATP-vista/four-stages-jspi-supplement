@@ -1,0 +1,72 @@
+{
+  "M": 100000,
+  "seed": 392100000,
+  "n": 65536,
+  "one": 3.99996e-05,
+  "QoverM": 3.2732395447351627e-05,
+  "wrong_one_shift": 4,
+  "P3": {
+    "direct_error_max": 4.989049173786952e-10,
+    "correct_p": 95022,
+    "swapped_p": 4977,
+    "zero_wrong_q": 446,
+    "zero_correct_q": 12340
+  },
+  "P4": {
+    "direct_error_max": 6.105532156241988e-10,
+    "correct_p": 95022,
+    "swapped_p": 4977,
+    "zero_wrong_q": 290,
+    "zero_correct_q": 10983
+  },
+  "C3": {
+    "direct_error_max": 4.094887762207122e-10,
+    "correct_p": 95022,
+    "swapped_p": 4977,
+    "zero_wrong_q": 556,
+    "zero_correct_q": 11190
+  },
+  "C4": {
+    "direct_error_max": 5.313924855698815e-10,
+    "correct_p": 95022,
+    "swapped_p": 4977,
+    "zero_wrong_q": 265,
+    "zero_correct_q": 11038
+  },
+  "P3b": {
+    "direct_error_max": 4.0639858145397056e-10,
+    "correct_p": 94650,
+    "swapped_p": 5350,
+    "zero_wrong_q": 498,
+    "zero_correct_q": 12951
+  },
+  "P4b": {
+    "direct_error_max": 3.7561354200577046e-10,
+    "correct_p": 94376,
+    "swapped_p": 5624,
+    "zero_wrong_q": 279,
+    "zero_correct_q": 11025
+  },
+  "MC2": {
+    "direct_error_max": 5.270095471132663e-10,
+    "correct_p": 94961,
+    "swapped_p": 5039,
+    "zero_wrong_q": 3042,
+    "zero_correct_q": 3042
+  },
+  "commit": {
+    "y": 0.15066666666666667,
+    "correct_r": 4029,
+    "omitted_r": 446
+  },
+  "P4_control": 0.4883498579060017,
+  "P4_bad_slack": 12.913136858557575,
+  "lookup": [
+    90787,
+    468
+  ],
+  "seq": -1.2731450555115085,
+  "seq_replay": -1.27314505554071,
+  "seq_reversed": 579339399.6312282,
+  "seconds": 0.3907587081193924
+}

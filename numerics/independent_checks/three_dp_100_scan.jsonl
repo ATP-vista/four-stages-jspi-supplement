@@ -1,0 +1,15 @@
+{"M": 100, "outer": 120, "inner": 24, "pilot": [4, 4], "S_three_lower": 4.3632203647914025, "S_control_no_second_batch": 32.512597475396774, "seconds": 41.5}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [6, 6], "S_three_lower": 3.1967323520391346, "S_control_no_second_batch": 23.54550256102408, "seconds": 37.3}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [8, 8], "S_three_lower": 2.5241250378264226, "S_control_no_second_batch": 18.298961149437332, "seconds": 31.6}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [9, 9], "S_three_lower": 2.316141851612997, "S_control_no_second_batch": 16.395497579045696, "seconds": 29.1}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [10, 10], "S_three_lower": 2.184766951209724, "S_control_no_second_batch": 14.805741443552847, "seconds": 27.1}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [12, 12], "S_three_lower": 2.1219481281586923, "S_control_no_second_batch": 12.311100399037628, "seconds": 23.5}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [13, 13], "S_three_lower": 2.1872657089003837, "S_control_no_second_batch": 11.335297157173216, "seconds": 21.6}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [14, 14], "S_three_lower": 2.3122655905291367, "S_control_no_second_batch": 10.515219029498098, "seconds": 20.5}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [16, 16], "S_three_lower": 2.7334333529208266, "S_control_no_second_batch": 9.305680653741547, "seconds": 18.2}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [11, 11], "S_three_lower": 2.121397467291729, "S_control_no_second_batch": 13.458980384880249, "seconds": 25.2}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [11, 12], "S_three_lower": 2.119864261101327, "S_control_no_second_batch": 12.882056106525795, "seconds": 23.6}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [10, 12], "S_three_lower": 2.144999060347743, "S_control_no_second_batch": 13.547797058362278, "seconds": 24.2}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [10, 11], "S_three_lower": 2.1515517004798426, "S_control_no_second_batch": 14.129991929045104, "seconds": 24.7}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [12, 13], "S_three_lower": 2.152328333259618, "S_control_no_second_batch": 11.819304395168729, "seconds": 22.6}
+{"M": 100, "outer": 120, "inner": 24, "pilot": [2, 2], "S_three_lower": 6.720227760431499, "S_control_no_second_batch": 52.01079972191167, "seconds": 39.0}
